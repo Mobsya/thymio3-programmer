@@ -3,3 +3,6 @@ dist
 .DS_Store
 *.local
 .vite
+
+# Latest ESP32 firmware, downloaded at dev/build time (scripts/fetch-esp32-firmware.mjs)
+public/firmware/FULL-ESP32-*.bin

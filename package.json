@@ -4,8 +4,12 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "fetch:esp32": "node scripts/fetch-esp32-firmware.mjs",
+    "predev": "npm run fetch:esp32",
     "dev": "vite",
+    "predev:https": "npm run fetch:esp32",
     "dev:https": "HTTPS=1 vite",
+    "prebuild": "npm run fetch:esp32",
     "build": "tsc && vite build",
     "preview": "vite preview",
     "preview:https": "HTTPS=1 vite preview"
