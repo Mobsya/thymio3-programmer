@@ -1,14 +1,14 @@
 {
   "stm32": [
     {
-      "name": "STM32-20260825-d2fcf096.bin",
-      "url": "./firmware/STM32-20260825-d2fcf096.bin"
+      "name": "STM32-20261119-3b864d1b.bin",
+      "url": "./firmware/STM32-20261119-3b864d1b.bin"
     }
   ],
   "esp32": [
     {
-      "name": "FULL-ESP32-20260928-e359d97c-1.10.2.bin",
-      "url": "./firmware/FULL-ESP32-20260928-e359d97c-1.10.2.bin"
+      "name": "FULL-ESP32-2026-10-05-872e8c2-1.10.2.bin",
+      "url": "./firmware/FULL-ESP32-2026-10-05-872e8c2-1.10.2.bin"
     }
   ]
 }
